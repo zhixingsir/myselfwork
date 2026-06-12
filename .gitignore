@@ -1,0 +1,18 @@
+# IDEA 配置文件
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+target/
+
+# 编译生成的文件
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
